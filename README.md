@@ -1,6 +1,6 @@
 <div align="center">
 
-![Header](images/github-banner.png)
+![Header](images/github-banner.gif)
 
 # Hi there, I'm Martin Bustos 👋
 
