@@ -4,53 +4,80 @@
 
 # Hi there, I'm Martin Bustos 👋
 
-a game developer with over 25+ years of experience crafting games and tools for Unity developers
+a game developer with 25+ years of experience, 15+ published games and 100+ Unity assets
 
+<a href="https://fronkongames.github.io/" target="_blank">![](https://img.shields.io/badge/web-%23FF6B35.svg?&style=for-the-badge&logo=githubpages&logoColor=white)</a>
+<a href="https://assetstore.unity.com/publishers/62716" target="_blank">![](https://img.shields.io/badge/Unity_Asset_Store-100%2B_assets-222c37?style=for-the-badge&logo=unity&logoColor=white)</a>
+<a href="https://www.youtube.com/@fronkongames" target="_blank">![](https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white)</a>
 <a href="https://bsky.app/profile/fronkongames.bsky.social" target="_blank">![](https://img.shields.io/badge/bluesky-%231DA1F2.svg?&style=for-the-badge&logo=bluesky&logoColor=white)</a>
+<a href="https://x.com/fronkongames" target="_blank">![](https://img.shields.io/badge/x-%23000000.svg?&style=for-the-badge&logo=x&logoColor=white)</a>
 <a href="https://www.linkedin.com/in/martinbr" target="_blank">![](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)</a>
+<a href="mailto:fronkongames@gmail.com" target="_blank">![](https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white)</a>
 ![](https://komarev.com/ghpvc/?username=fronkongames&label=Profile%20views&color=0e75b6&style=for-the-badge)
 
 </div>
 
 
-* :telescope: I am currently working on a [zombie card game](https://fronkongames.github.io/projects/kairos/), a [framework for game development](https://github.com/FronkonGames/GameWork-Foundation) and [assets for Unity](https://assetstore.unity.com/publishers/62716).
+* :telescope: I am currently working on **[Kairos](https://fronkongames.github.io/projects/kairos/)** (a zombie card game), **[APECS](https://fronkongames.github.io/projects/apecs/)** (an archetype-based ECS), a [framework for game development](https://github.com/FronkonGames/GameWork-Foundation) and [assets for Unity](https://assetstore.unity.com/publishers/62716).
 * :memo: I write articles on [my web](https://fronkongames.github.io/).
-* :speech_balloon: Ask me about **game development** and **Unity** (**fronkongames@gmail.com**).
+* :speech_balloon: Ask me about **game development** and **Unity** ([fronkongames@gmail.com](mailto:fronkongames@gmail.com)).
 
 ## Game Development
 
-* **Game:Work**, a framework to develop Unity based games.
-  * **[Foundation](https://github.com/FronkonGames/GameWork-Foundation)**: architecture-agnostic code and tools.
-  * **[Core](https://github.com/FronkonGames/GameWork-Core)**: a micro-kernel framework with dependency injection and event-driven communication.
-  * Modules:
-    * **[Local Data](https://github.com/FronkonGames/GameWork-Local-Data)**: async load/save local data with compression, encryption and integrity check.
-    * **[Scene](https://github.com/FronkonGames/GameWork-Scene)**: async scene loading management module.
-    * **[Tween](https://github.com/FronkonGames/GameWork-Tween)**: tween / easing module.
-* Code, tools and utilities for video game development.
-  * **[APECS](https://github.com/FronkonGames/APECS)**: a ECS with archetype chunk storage, type-safe queries, deferred command buffers and transient events.
-  * **[Tiny Tweens](https://gist.github.com/FronkonGames/ae3d0d613ac4ea6738e288c0a490c020)**: a complete and easy to use Tweens library in one file.
-  * **[Build History](https://github.com/FronkonGames/Build-History)**: keep a history of all the builds you do.
-  * **[Palette Tool](https://github.com/FronkonGames/Palette-Tool)**: a tool for finding the perfect color palette.
-  * **[Code Wizard](https://github.com/FronkonGames/Code-Wizard)**: generation of customizable code templates for Unity.
-  * **[Tailwind](https://gist.github.com/FronkonGames/d8177d92b50ca29d346585b5a63361a2)**: an expertly-crafted color palette out-of-the-box, for Unity.
-  * **[Before Commit](https://marketplace.visualstudio.com/items?itemName=FronkonGames.before-commit)** highlights files that exceed a configurable size limit in the Source Control view before committing them.
-* **Datasets**, related to video game development.
-  * **Steam Games Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/steam-games-dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)), the largest dataset with information on games published on Steam.
-  * **Global Game Jam Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/Global-Game-Jam-Dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/global-game-jam-dataset)), information about games and participants of the '[Global Game Jam](https://globalgamejam.org/)'.
-* **Articles**.
-  * **[Awesome GameDev](https://github.com/FronkonGames/Awesome-Gamedev)**, a curated collection of resources to game development.
-  * **[Unity Is A Harsh Mistress 💔](https://fronkongames.github.io/blog/unity-is-a-harsh-mistress)**, a calm analysis of Unity's latest business plans and a conclusion.
-  * **[Design Patterns In Game Development](https://github.com/FronkonGames/GameWork-Foundation)**, a tutorial on the use of Design Patterns in game development.
-  * **[Introduction To Go](https://fronkongames.github.io/blog/introduction-to-go)**, the oldest board game still played today.
-* **Social Bots**, related to game development.
-  * **Game Development Daily News**, resources, news, and job offers about game development ([bsky](https://bsky.app/profile/gamedevdaily.bsky.social)).
-    * Spanish version ([bsky](https://bsky.app/profile/developeznews.bsky.social)).
-  * **Unity Store Deals**, searches for all asset offers in the Unity Store ([bsky](https://bsky.app/profile/unitystoredeals.bsky.social)).
-  * **Cant Refuse Offer**, Unity Store assets with good ratings and offers ([bsky](https://bsky.app/profile/cantrefuseoffer.bsky.social), [x](https://twitter.com/CantRefuseOffer)).
+<details close>
+  <summary>🧱 <b>Game:Work</b>, a framework to develop Unity based games. <i>(5 items)</i></summary>
+
+* **[Foundation](https://github.com/FronkonGames/GameWork-Foundation)**: architecture-agnostic code and tools.
+* **[Core](https://github.com/FronkonGames/GameWork-Core)**: a micro-kernel framework with dependency injection and event-driven communication.
+* Modules:
+  * **[Local Data](https://github.com/FronkonGames/GameWork-Local-Data)**: async load/save local data with compression, encryption and integrity check.
+  * **[Scene](https://github.com/FronkonGames/GameWork-Scene)**: async scene loading management module.
+  * **[Tween](https://github.com/FronkonGames/GameWork-Tween)**: tween / easing module.
+
+</details>
+
+<details close>
+  <summary>🛠️ <b>Code</b>, tools and utilities for video game development. <i>(7 items)</i></summary>
+
+* **[APECS](https://github.com/FronkonGames/APECS)**: a ECS with archetype chunk storage, type-safe queries, deferred command buffers and transient events.
+* **[Tiny Tweens](https://gist.github.com/FronkonGames/ae3d0d613ac4ea6738e288c0a490c020)**: a complete and easy to use Tweens library in one file.
+* **[Build History](https://github.com/FronkonGames/Build-History)**: keep a history of all the builds you do.
+* **[Palette Tool](https://github.com/FronkonGames/Palette-Tool)**: a tool for finding the perfect color palette.
+* **[Code Wizard](https://github.com/FronkonGames/Code-Wizard)**: generation of customizable code templates for Unity.
+* **[Tailwind](https://gist.github.com/FronkonGames/d8177d92b50ca29d346585b5a63361a2)**: an expertly-crafted color palette out-of-the-box, for Unity.
+* **[Before Commit](https://marketplace.visualstudio.com/items?itemName=FronkonGames.before-commit)** highlights files that exceed a configurable size limit in the Source Control view before committing them.
+
+</details>
+
+<details close>
+  <summary>📊 <b>Datasets</b>, related to video game development. <i>(2 items)</i></summary>
+
+* **Steam Games Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/steam-games-dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)), the largest dataset with information on games published on Steam.
+* **Global Game Jam Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/Global-Game-Jam-Dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/global-game-jam-dataset)), information about games and participants of the '[Global Game Jam](https://globalgamejam.org/)'.
+
+</details>
+
+<details close>
+  <summary>📝 <b>Articles</b>, about game development and more. <i>(4 items)</i></summary>
+
+* **[Awesome GameDev](https://github.com/FronkonGames/Awesome-Gamedev)**, a curated collection of resources to game development.
+* **[Unity Is A Harsh Mistress 💔](https://fronkongames.github.io/blog/unity-is-a-harsh-mistress)**, a calm analysis of Unity's latest business plans and a conclusion.
+* **[Design Patterns In Game Development](https://fronkongames.github.io/blog/design-patterns-in-game-development/)**, a tutorial on the use of Design Patterns in game development.
+* **[Introduction To Go](https://fronkongames.github.io/blog/introduction-to-go)**, the oldest board game still played today.
+
+</details>
+
+<details close>
+  <summary>🤖 <b>Social Bots</b>, related to game development. <i>(3 items)</i></summary>
+
+* **Game Development Daily News**, resources, news, and job offers about game development ([bsky](https://bsky.app/profile/gamedevdaily.bsky.social)).
+  * Spanish version ([bsky](https://bsky.app/profile/developeznews.bsky.social)).
+* **Unity Store Deals**, searches for all asset offers in the Unity Store ([bsky](https://bsky.app/profile/unitystoredeals.bsky.social)).
+* **Cant Refuse Offer**, Unity Store assets with good ratings and offers ([bsky](https://bsky.app/profile/cantrefuseoffer.bsky.social), [x](https://twitter.com/CantRefuseOffer)).
+
+</details>
 
 ## Assets for Unity
-
-<a href="https://assetstore.unity.com/publishers/62716" target="_blank">![](https://img.shields.io/badge/Unity_Asset_Store-100%2B_assets-222c37?style=for-the-badge&logo=unity&logoColor=white)</a>
 
 🎯 **[True Ballistics](https://assetstore.unity.com/packages/templates/systems/true-ballistics-326593)**, a physically-accurate ballistics simulation ([youtube](https://www.youtube.com/watch?v=44zTW3yJL-Y)).<br>
 🎬 **[Camera Transitions](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/camera-transitions-293650)**, a collection of cinematic, realtime and easy-to-use camera transition effects ([demo](https://fronkongames.github.io/demo-camera-transitions/), [youtube](https://www.youtube.com/watch?v=8eKo8r3TG44)).
@@ -82,7 +109,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 * **[Damage](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-damage-247019)**, a visual indicator of health and damage received ([demo](https://fronkongames.github.io/demos-spiceup/damage/), [youtube](https://www.youtube.com/watch?v=rChUFliVX_E)).
 * **[Drunk](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-drunk-247929)**, now you can let players know that they are drinking too much ([demo](https://fronkongames.github.io/demos-spiceup/drunk/), [youtube](https://www.youtube.com/watch?v=L7agg4NP7XU)).
 * **[Stoned](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-stoned-248596)**, too many potions of questionable origin? This asset simulates any of its effects! ([demo](https://fronkongames.github.io/demos-spiceup/stoned/), [youtube](https://www.youtube.com/watch?v=5f_TMTkHXM0)).
-* **[Frozen](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-frozen-249207)**, experience a realistic and immersive freezing effect ([demo](https://fronkongames.github.io/demos-spiceup/frozen/), [youtube](https://www.youtube.com/watch?v=5f_TMTkHXM0)).
+* **[Frozen](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-frozen-249207)**, experience a realistic and immersive freezing effect ([demo](https://fronkongames.github.io/demos-spiceup/frozen/)).
 * **[Speed Lines](https://assetstore.unity.com/packages/slug/250408)**, anime speed lines ([demo](https://fronkongames.github.io/demos-spiceup/speedlines/), [youtube](https://www.youtube.com/watch?v=KfDiwLYM6xw)).
 * **[Blurry](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-blurry-251642)**, blurred vision based on previous frames ([demo](https://fronkongames.github.io/demos-spiceup/blurry/), [youtube](https://www.youtube.com/watch?v=izte-BmU-nw)).
 * **[Double Vision](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/spice-up-double-vision-252006)**, dual vision effect with steroids ([demo](https://fronkongames.github.io/demos-spiceup/doublevision/), [youtube](https://www.youtube.com/watch?v=FPELiWUmtw4)).
@@ -196,8 +223,10 @@ a game developer with over 25+ years of experience crafting games and tools for 
 
 ## Games published
 
+### Teachlabs
+
 <details close>
-  <summary><b>Powernauts (Android, iOS)</b>, Teachlabs, CTO / Lead Game Programmer.</summary>
+  <summary><b>Powernauts (Android, iOS)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=9cTPSxZqZfY"><img src="https://img.youtube.com/vi/9cTPSxZqZfY/0.jpg"></img></a></th>
@@ -207,8 +236,10 @@ a game developer with over 25+ years of experience crafting games and tools for 
   </table>
 </details>
 
+### Freedom Factory Studios
+
 <details close>
-  <summary><b>Motorama (Steam)</b>, Freedom Factory Studios, CTO / Lead Game Programmer.</summary>
+  <summary><b>Motorama (Steam)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=I_RbagXOpXk"><img src="https://img.youtube.com/vi/I_RbagXOpXk/0.jpg"></img></a></th>
@@ -221,7 +252,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Naraba World (PC, Nintendo DS)</b>, Freedom Factory Studios, CTO / Lead Game Programmer.</summary>
+  <summary><b>Naraba World (PC, Nintendo DS)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=bF5DJOQkFPE"><img src="https://img.youtube.com/vi/bF5DJOQkFPE/0.jpg"></img></a></th>
@@ -234,7 +265,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Baobab Planet (PC, Online)</b>, Freedom Factory Studios, CTO / Lead Game Programmer.</summary>
+  <summary><b>Baobab Planet (PC, Online)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=yXq3sCn2cjQ"><img src="https://img.youtube.com/vi/yXq3sCn2cjQ/0.jpg"></img></a></th>
@@ -246,7 +277,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Brico Party aka Fix It (PC, Wii, Nintendo DS)</b>, Freedom Factory Studios, CTO / Lead Game Programmer.</summary>
+  <summary><b>Brico Party aka Fix It (PC, Wii, Nintendo DS)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=9j_7w6CLmjE"><img src="https://img.youtube.com/vi/9j_7w6CLmjE/0.jpg"></img></a></th>
@@ -258,7 +289,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Fritz Chess (PC, Wii, PS3)</b>, Freedom Factory Studios, CTO / Lead Game Programmer.</summary>
+  <summary><b>Fritz Chess (PC, Wii, PS3)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><img alt="Fritz Chess" src="images/Fritz_0.jpg" width="374"></th>
@@ -270,7 +301,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Cycling Evolution aka Radsport Evolution (PC)</b>, Freedom Factory Studios, CTO / Lead Game Programmer.</summary>
+  <summary><b>Cycling Evolution aka Radsport Evolution (PC)</b>, CTO / Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=IsHRIYzHxFo"><img src="https://img.youtube.com/vi/IsHRIYzHxFo/0.jpg"></img></a></th>
@@ -281,8 +312,10 @@ a game developer with over 25+ years of experience crafting games and tools for 
   </table>
 </details>
 
+### Play Wireless
+
 <details close>
-  <summary><b>Zed City (PC, Online)</b>, Play Wireless, Lead Game Programmer.</summary>
+  <summary><b>Zed City (PC, Online)</b>, Lead Game Programmer.</summary>
   <table>
     <tr>
       <th><a href="https://www.youtube.com/watch?v=b7MHK6iD2_0"><img src="https://img.youtube.com/vi/b7MHK6iD2_0/0.jpg"></img></a></th>
@@ -295,8 +328,10 @@ a game developer with over 25+ years of experience crafting games and tools for 
   </table>
 </details>
 
+### Bety Byte
+
 <details close>
-  <summary><b>Summer / Winter Battle (PC, Online)</b>, Bety Byte / Coca Cola, Game programmer and Tools.</summary>
+  <summary><b>Summer / Winter Battle (PC, Online)</b>, for Coca Cola, Game programmer and Tools.</summary>
   <table>
     <tr>
       <th><img alt="Summer / Winter Battle" src="images/Battle_0.jpg" width="374"></th>
@@ -307,7 +342,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Hurakan Condor (PC, Online)</b>, Bety Byte / Port Aventura, Coca Cola, Game programmer and Tools.</summary>
+  <summary><b>Hurakan Condor (PC, Online)</b>, for Port Aventura, Coca Cola, Game programmer and Tools.</summary>
   <table>
     <tr>
       <th><img alt="Hurakan Condor" src="images/HurakanCondor_0.jpg" width="374"></th>
@@ -316,7 +351,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Acción Rescate (PC)</b>, Bety Byte / Bimbo, Game programmer and Tools.</summary>
+  <summary><b>Acción Rescate (PC)</b>, for Bimbo, Game programmer and Tools.</summary>
   <table>
     <tr>
       <th><img alt="Accion Rescate" src="images/AccionRescate_0.jpg" width="374"></th>
@@ -329,7 +364,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Futbol 11 (PC, Online)</b>, Bety Byte / Coca Cola, Game programmer and Tools.</summary>
+  <summary><b>Futbol 11 (PC, Online)</b>, for Coca Cola, Game programmer and Tools.</summary>
   <table>
     <tr>
       <th><img alt="Futbol 11" src="images/Futbol11_0.jpg" width="374"></th>
@@ -339,7 +374,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Universal Mediterránea (PC)</b>, Bety Byte / Universal Warner Bros, Game programmer and Tools.</summary>
+  <summary><b>Universal Mediterránea (PC)</b>, for Universal Warner Bros, Game programmer and Tools.</summary>
   <table>
     <tr>
       <th><img alt="Universal Mediterránea" src="images/UniversalMediterranea_0.jpg"></th>
@@ -348,7 +383,7 @@ a game developer with over 25+ years of experience crafting games and tools for 
 </details>
 
 <details close>
-  <summary><b>Tunnel Of Love (PC, Online)</b>, Bety Byte / Coca Cola, Game programmer and Tools.</summary>
+  <summary><b>Tunnel Of Love (PC, Online)</b>, for Coca Cola, Game programmer and Tools.</summary>
   <table>
     <tr>
       <th><img alt="Tunnel Of Love" src="images/TunnelOfLove_0.jpg" width="374"></th>
@@ -358,8 +393,10 @@ a game developer with over 25+ years of experience crafting games and tools for 
   </table>
 </details>
 
+### Dinamic Multimedia
+
 <details close>
-  <summary><b>PC Fútbol 2001 (PC)</b>, Dinamic Multimedia, Game programmer and 3DSMax Tools.</summary>
+  <summary><b>PC Fútbol 2001 (PC)</b>, Game programmer and 3DSMax Tools.</summary>
   <table>
     <tr>
       <th><img alt="PC Fútbol 2001" src="images/PCFutbol2001_0.jpg"></th>
@@ -370,8 +407,10 @@ a game developer with over 25+ years of experience crafting games and tools for 
   </table>
 </details>
 
+### Eurisko Software
+
 <details close>
-  <summary><b>Speed Arrow 2000 (PC)</b>, Eurisko Software, 48h game jam.</summary>
+  <summary><b>Speed Arrow 2000 (PC)</b>, 48h game jam.</summary>
   <table>
     <tr>
       <th><img alt="Speed Arrow" src="images/sa_menu_1.webp"></th>
