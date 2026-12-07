@@ -7,7 +7,7 @@
 a game developer with 25+ years of experience, 15+ published games and 100+ Unity assets
 
 <a href="https://fronkongames.github.io/" target="_blank">![](https://img.shields.io/badge/web-%23FF6B35.svg?&style=for-the-badge&logo=githubpages&logoColor=white)</a>
-<a href="https://assetstore.unity.com/publishers/62716" target="_blank">![](https://img.shields.io/badge/Unity_Asset_Store-100%2B_assets-222c37?style=for-the-badge&logo=unity&logoColor=white)</a>
+<a href="https://assetstore.unity.com/publishers/62716" target="_blank">![](https://img.shields.io/badge/Asset_Store-222c37?style=for-the-badge&logo=unity&logoColor=white)</a>
 <a href="https://www.youtube.com/@fronkongames" target="_blank">![](https://img.shields.io/badge/youtube-%23FF0000.svg?&style=for-the-badge&logo=youtube&logoColor=white)</a>
 <a href="https://bsky.app/profile/fronkongames.bsky.social" target="_blank">![](https://img.shields.io/badge/bluesky-%231DA1F2.svg?&style=for-the-badge&logo=bluesky&logoColor=white)</a>
 <a href="https://x.com/fronkongames" target="_blank">![](https://img.shields.io/badge/x-%23000000.svg?&style=for-the-badge&logo=x&logoColor=white)</a>
