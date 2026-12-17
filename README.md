@@ -50,7 +50,10 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 </details>
 
 <details close>
-  <summary>📊 <b>Datasets</b>, related to video game development. <i>(2 items)</i></summary>
+  <summary>🧠 <b>AI & Datasets</b>, LLMs and data related to video game development. <i>(4 items)</i></summary>
+
+* **[Build an LLM from Scratch](https://github.com/FronkonGames/Build-LLM-from-Scratch)**, a book to learn how Large Language Models work by building one from zero.
+* **Blurb** ([huggingface](https://huggingface.co/FronkonGames/blurb), [bsky](https://bsky.app/profile/blurb-llm.bsky.social)), the tiny LLM built in the book, that invents a new video game every day.
 
 * **Steam Games Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/steam-games-dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)), the largest dataset with information on games published on Steam.
 * **Global Game Jam Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/Global-Game-Jam-Dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/global-game-jam-dataset)), information about games and participants of the '[Global Game Jam](https://globalgamejam.org/)'.
@@ -64,14 +67,6 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 * **[Unity Is A Harsh Mistress 💔](https://fronkongames.github.io/blog/unity-is-a-harsh-mistress)**, a calm analysis of Unity's latest business plans and a conclusion.
 * **[Design Patterns In Game Development](https://fronkongames.github.io/blog/design-patterns-in-game-development/)**, a tutorial on the use of Design Patterns in game development.
 * **[Introduction To Go](https://fronkongames.github.io/blog/introduction-to-go)**, the oldest board game still played today.
-
-</details>
-
-<details close>
-  <summary>🧠 <b>AI</b>, learning how LLMs work by building one. <i>(2 items)</i></summary>
-
-* **[Build an LLM from Scratch](https://github.com/FronkonGames/Build-LLM-from-Scratch)**, a book to learn how Large Language Models work by building one from zero.
-* **Blurb** ([huggingface](https://huggingface.co/FronkonGames/blurb), [bsky](https://bsky.app/profile/blurb-llm.bsky.social)), the tiny LLM built in the book, that invents a new video game every day.
 
 </details>
 
