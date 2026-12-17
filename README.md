@@ -13,7 +13,7 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 <a href="https://x.com/fronkongames" target="_blank">![](https://img.shields.io/badge/x-%23000000.svg?&style=for-the-badge&logo=x&logoColor=white)</a>
 <a href="https://www.linkedin.com/in/martinbr" target="_blank">![](https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=white)</a>
 <a href="mailto:fronkongames@gmail.com" target="_blank">![](https://img.shields.io/badge/email-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=white)</a>
-![](https://komarev.com/ghpvc/?username=fronkongames&label=Profile%20views&color=0e75b6&style=for-the-badge)
+![](https://komarev.com/ghpvc/?username=fronkongames&label=Views&color=0e75b6&style=for-the-badge)
 
 </div>
 
