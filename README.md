@@ -17,11 +17,6 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 
 </div>
 
-
-* :telescope: I am currently working on **[Kairos](https://fronkongames.github.io/projects/kairos/)** (a zombie card game), **[APECS](https://fronkongames.github.io/projects/apecs/)** (an archetype-based ECS), a [framework for game development](https://github.com/FronkonGames/GameWork-Foundation) and [assets for Unity](https://assetstore.unity.com/publishers/62716).
-* :memo: I write articles on [my web](https://fronkongames.github.io/).
-* :speech_balloon: Ask me about **game development** and **Unity** ([fronkongames@gmail.com](mailto:fronkongames@gmail.com)).
-
 ## Game Development
 
 <details close>
@@ -81,9 +76,6 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 </details>
 
 ## Assets for Unity
-
-🎯 **[True Ballistics](https://assetstore.unity.com/packages/templates/systems/true-ballistics-326593)**, a physically-accurate ballistics simulation ([youtube](https://www.youtube.com/watch?v=44zTW3yJL-Y)).<br>
-🎬 **[Camera Transitions](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/camera-transitions-293650)**, a collection of cinematic, realtime and easy-to-use camera transition effects ([demo](https://fronkongames.github.io/demo-camera-transitions/), [youtube](https://www.youtube.com/watch?v=8eKo8r3TG44)).
 
 <details close>
   <summary>🎨 <b><a href="https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/artistic-bundle-272266">Artistic Bundle</a></b>, enhance your creativity and get a unique style with this effects bundle. <i>(15 assets)</i></summary>
@@ -223,6 +215,9 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 * **[Sci-Fi](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/luts-sci-fi-280709)**, futuristic and dystopian looks ([demo](https://fronkongames.github.io/demos-luts/scifi/), [youtube](https://www.youtube.com/watch?v=ItmAGy08gAY)).
 
 </details>
+
+🎯 **[True Ballistics](https://assetstore.unity.com/packages/templates/systems/true-ballistics-326593)**, a physically-accurate ballistics simulation ([youtube](https://www.youtube.com/watch?v=44zTW3yJL-Y)).<br>
+🎬 **[Camera Transitions](https://assetstore.unity.com/packages/vfx/shaders/fullscreen-camera-effects/camera-transitions-293650)**, a collection of cinematic, realtime and easy-to-use camera transition effects ([demo](https://fronkongames.github.io/demo-camera-transitions/), [youtube](https://www.youtube.com/watch?v=8eKo8r3TG44)).
 
 ## Games published
 
