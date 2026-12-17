@@ -68,12 +68,21 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 </details>
 
 <details close>
-  <summary>🤖 <b>Social Bots</b>, related to game development. <i>(3 items)</i></summary>
+  <summary>🧠 <b>AI</b>, learning how LLMs work by building one. <i>(2 items)</i></summary>
+
+* **[Build an LLM from Scratch](https://github.com/FronkonGames/Build-LLM-from-Scratch)**, a book to learn how Large Language Models work by building one from zero.
+* **Blurb** ([huggingface](https://huggingface.co/FronkonGames/blurb), [bsky](https://bsky.app/profile/blurb-llm.bsky.social)), the tiny LLM built in the book, that invents a new video game every day.
+
+</details>
+
+<details close>
+  <summary>🤖 <b>Social Bots</b>, related to game development. <i>(4 items)</i></summary>
 
 * **Game Development Daily News**, resources, news, and job offers about game development ([bsky](https://bsky.app/profile/gamedevdaily.bsky.social)).
   * Spanish version ([bsky](https://bsky.app/profile/developeznews.bsky.social)).
 * **Unity Store Deals**, searches for all asset offers in the Unity Store ([bsky](https://bsky.app/profile/unitystoredeals.bsky.social)).
 * **Cant Refuse Offer**, Unity Store assets with good ratings and offers ([bsky](https://bsky.app/profile/cantrefuseoffer.bsky.social), [x](https://twitter.com/CantRefuseOffer)).
+* **Blurb**, a tiny LLM that invents a new video game, with its cover art, every day ([bsky](https://bsky.app/profile/blurb-llm.bsky.social)).
 
 </details>
 
