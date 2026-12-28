@@ -4,7 +4,7 @@
 
 # Hi there, I'm Martin Bustos 👋
 
-a game developer with 25+ years of experience, 15+ published games, 1 book and 100+ Unity assets
+#### a game developer with **25+ years** of experience, **15+ published games**, **1 book** and **100+ Unity assets**
 
 <a href="https://fronkongames.github.io/" target="_blank">![](https://img.shields.io/badge/web-%23FF6B35.svg?&style=for-the-badge&logo=githubpages&logoColor=white)</a>
 <a href="https://assetstore.unity.com/publishers/62716" target="_blank">![](https://img.shields.io/badge/Assets-222c37?style=for-the-badge&logo=unity&logoColor=white)</a>
