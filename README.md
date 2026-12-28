@@ -4,7 +4,7 @@
 
 # Hi there, I'm Martin Bustos 👋
 
-a game developer with 25+ years of experience, 15+ published games and 100+ Unity assets
+a game developer with 25+ years of experience, 15+ published games, 1 book and 100+ Unity assets
 
 <a href="https://fronkongames.github.io/" target="_blank">![](https://img.shields.io/badge/web-%23FF6B35.svg?&style=for-the-badge&logo=githubpages&logoColor=white)</a>
 <a href="https://assetstore.unity.com/publishers/62716" target="_blank">![](https://img.shields.io/badge/Assets-222c37?style=for-the-badge&logo=unity&logoColor=white)</a>
@@ -20,20 +20,13 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 ## Work
 
 <details close>
-  <summary>🧱 <b>Game:Work</b>, a framework to develop Unity based games. <i>(5 items)</i></summary>
+  <summary>🛠️ <b>Code</b>, tools and utilities for video game development.</summary>
 
-* **[Foundation](https://github.com/FronkonGames/GameWork-Foundation)**: architecture-agnostic code and tools.
-* **[Core](https://github.com/FronkonGames/GameWork-Core)**: a micro-kernel framework with dependency injection and event-driven communication.
-* Modules:
-  * **[Local Data](https://github.com/FronkonGames/GameWork-Local-Data)**: async load/save local data with compression, encryption and integrity check.
-  * **[Scene](https://github.com/FronkonGames/GameWork-Scene)**: async scene loading management module.
-  * **[Tween](https://github.com/FronkonGames/GameWork-Tween)**: tween / easing module.
-
-</details>
-
-<details close>
-  <summary>🛠️ <b>Code</b>, tools and utilities for video game development. <i>(7 items)</i></summary>
-
+* **[Game:Work Foundation](https://github.com/FronkonGames/GameWork-Foundation)**: architecture-agnostic code and tools.
+  * **[Game:Work Core](https://github.com/FronkonGames/GameWork-Core)**: a micro-kernel framework with dependency injection and event-driven communication.
+    * **[Local Data](https://github.com/FronkonGames/GameWork-Local-Data)**: async load/save local data with compression, encryption and integrity check.
+    * **[Scene](https://github.com/FronkonGames/GameWork-Scene)**: async scene loading management module.
+    * **[Tween](https://github.com/FronkonGames/GameWork-Tween)**: tween / easing module.
 * **[APECS](https://github.com/FronkonGames/APECS)**: a ECS with archetype chunk storage, type-safe queries, deferred command buffers and transient events.
 * **[Tiny Tweens](https://gist.github.com/FronkonGames/ae3d0d613ac4ea6738e288c0a490c020)**: a complete and easy to use Tweens library in one file.
 * **[Build History](https://github.com/FronkonGames/Build-History)**: keep a history of all the builds you do.
@@ -45,16 +38,15 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 </details>
 
 <details close>
-  <summary>📚 <b>Books</b> <i>(1 items)</i></summary>
+  <summary>📚 <b>Books</b>.</summary>
 
 * **[Build an LLM from Scratch (The Fun Way)](https://www.amazon.com/dp/B0HWQ6F7HR)**: build a real LLM in Python, from zero coding knowledge.
 
 </details>
 
 <details close>
-  <summary>🧠 <b>AI & Datasets</b>, LLMs and data related to video game development. <i>(4 items)</i></summary>
+  <summary>🧠 <b>AI & Datasets</b>, LLMs and data related to video game development.</summary>
 
-* **[Build an LLM from Scratch](https://github.com/FronkonGames/Build-LLM-from-Scratch)**, a book to learn how Large Language Models work by building one from zero.
 * **Blurb** ([huggingface](https://huggingface.co/FronkonGames/blurb), [bsky](https://bsky.app/profile/blurb-llm.bsky.social)), the tiny LLM built in the book, that invents a new video game every day.
 * **Steam Games Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/steam-games-dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/steam-games-dataset)), the largest dataset with information on games published on Steam.
 * **Global Game Jam Dataset** ([huggingface](https://huggingface.co/datasets/FronkonGames/Global-Game-Jam-Dataset), [kaggle](https://www.kaggle.com/datasets/fronkongames/global-game-jam-dataset)), information about games and participants of the '[Global Game Jam](https://globalgamejam.org/)'.
@@ -62,7 +54,7 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 </details>
 
 <details close>
-  <summary>📝 <b>Articles</b>, about game development and more. <i>(4 items)</i></summary>
+  <summary>📝 <b>Articles</b>, about game development and more.</summary>
 
 * **[Awesome GameDev](https://github.com/FronkonGames/Awesome-Gamedev)**, a curated collection of resources to game development.
 * **[Unity Is A Harsh Mistress 💔](https://fronkongames.github.io/blog/unity-is-a-harsh-mistress)**, a calm analysis of Unity's latest business plans and a conclusion.
@@ -72,7 +64,7 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 </details>
 
 <details close>
-  <summary>🤖 <b>Social Bots</b>, related to game development. <i>(4 items)</i></summary>
+  <summary>🤖 <b>Social Bots</b>, related to game development.</summary>
 
 * **Game Development Daily News**, resources, news, and job offers about game development ([bsky](https://bsky.app/profile/gamedevdaily.bsky.social)).
   * Spanish version ([bsky](https://bsky.app/profile/developeznews.bsky.social)).
