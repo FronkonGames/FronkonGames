@@ -17,7 +17,7 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 
 </div>
 
-## Game Development
+## Work
 
 <details close>
   <summary>🧱 <b>Game:Work</b>, a framework to develop Unity based games. <i>(5 items)</i></summary>
@@ -41,6 +41,13 @@ a game developer with 25+ years of experience, 15+ published games and 100+ Unit
 * **[Code Wizard](https://github.com/FronkonGames/Code-Wizard)**: generation of customizable code templates for Unity.
 * **[Tailwind](https://gist.github.com/FronkonGames/d8177d92b50ca29d346585b5a63361a2)**: an expertly-crafted color palette out-of-the-box, for Unity.
 * **[Before Commit](https://marketplace.visualstudio.com/items?itemName=FronkonGames.before-commit)** highlights files that exceed a configurable size limit in the Source Control view before committing them.
+
+</details>
+
+<details close>
+  <summary>📚 <b>Books</b> <i>(1 items)</i></summary>
+
+* **[Build an LLM from Scratch (The Fun Way)](https://www.amazon.com/dp/B0HWQ6F7HR)**: build a real LLM in Python, from zero coding knowledge.
 
 </details>
 
